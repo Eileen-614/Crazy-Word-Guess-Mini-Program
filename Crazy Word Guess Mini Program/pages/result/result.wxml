@@ -1,0 +1,46 @@
+<navigation-bar title="游戏结束" back="{{false}}" color="#2D1B2E" background="transparent"></navigation-bar>
+<view class="page-result">
+  <!-- 装饰元素 -->
+  <view class="confetti c1">🎀</view>
+  <view class="confetti c2">🌟</view>
+  <view class="confetti c3">💗</view>
+  <view class="confetti c4">✨</view>
+  <view class="confetti c5">🌸</view>
+  <view class="confetti c6">💫</view>
+
+  <!-- 顶部留白 -->
+  <view class="r-spacer-top"></view>
+
+  <!-- 结果标题 -->
+  <view class="result-header">
+    <text class="result-title">{{resultTitle}}</text>
+    <text class="result-emoji">{{resultEmoji}}</text>
+  </view>
+
+  <!-- 成绩展示 -->
+  <view class="score-card">
+    <text class="score-big">{{score}}</text>
+    <view class="score-divider">
+      <text class="score-stat">猜对 {{score}}/{{total}} 题</text>
+      <text class="score-dot">·</text>
+      <text class="score-stat">正确率 {{accuracy}}%</text>
+    </view>
+  </view>
+
+  <!-- 评价文案 -->
+  <view class="evaluation">{{evaluation}}</view>
+
+  <!-- 历史最高分 -->
+  <view class="max-score" wx:if="{{maxScore > 0}}">
+    <text class="max-score-label">🏆 历史最高分：{{maxScore}}</text>
+  </view>
+
+  <!-- 操作按钮 -->
+  <view class="result-btns">
+    <button class="btn-again" bindtap="playAgain">再来一局</button>
+    <button class="btn-home" bindtap="goHome">返回首页</button>
+  </view>
+
+  <!-- 底部留白 -->
+  <view class="r-spacer-bottom"></view>
+</view>

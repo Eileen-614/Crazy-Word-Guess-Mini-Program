@@ -1,0 +1,48 @@
+<navigation-bar title="疯狂猜词" back="{{false}}" color="#4A3B4D" background="#FFE8E8"></navigation-bar>
+<view class="page-home">
+  <!-- 装饰光晕 -->
+  <view class="glow-spot g1"></view>
+  <view class="glow-spot g2"></view>
+
+  <!-- 装饰浮动元素 -->
+  <view class="float-icon f1">💗</view>
+  <view class="float-icon f2">✨</view>
+  <view class="float-icon f3">🌸</view>
+
+  <!-- 主体内容 -->
+  <view class="mascot-area">
+    <view class="mascot-glow"></view>
+    <view class="mascot-circle">
+      <text class="mascot-icon">🐰</text>
+    </view>
+  </view>
+
+  <view class="title-area">
+    <text class="title-main">疯狂猜词</text>
+    <text class="title-sub">✦ 朋友聚会 · 家庭娱乐 ✦</text>
+  </view>
+
+  <view class="btn-area">
+    <button class="btn-start" bindtap="startGame">开始游戏</button>
+    <button class="btn-rules" bindtap="showRules">📖 游戏规则</button>
+  </view>
+
+  <view class="footer">
+    <text class="footer-text">v1.0.0</text>
+  </view>
+
+  <!-- 规则弹窗 -->
+  <view class="modal-mask {{showRulesModal ? 'modal-show' : ''}}" bindtap="hideRules">
+    <view class="modal-content" catchtap="stopPropagation">
+      <view class="modal-title">🎮 游戏规则</view>
+      <view class="modal-body">
+        <view class="rule-item">1. 一名玩家手持设备，屏幕朝向其他玩家</view>
+        <view class="rule-item">2. 持设备者看不到屏幕上的词语</view>
+        <view class="rule-item">3. 其他玩家通过语言和肢体动作描述词汇</view>
+        <view class="rule-item">4. 猜对后点击左侧 <text class="rule-tag correct">✓</text>，跳过点击右侧 <text class="rule-tag skip">✗</text></view>
+        <view class="rule-item">5. 限时60秒，猜对越多得分越高！</view>
+      </view>
+      <button class="btn-got-it" bindtap="hideRules">知道了！</button>
+    </view>
+  </view>
+</view>

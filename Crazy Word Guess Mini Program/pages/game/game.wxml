@@ -1,0 +1,41 @@
+<navigation-bar title="疯狂猜词" back="{{false}}" color="#2D1B2E" background="#FFE8E8"></navigation-bar>
+<view class="page-game">
+  <!-- 顶部信息栏 -->
+  <view class="top-bar">
+    <view class="info-item">
+      <text class="info-label">得分</text>
+      <text class="info-value score-value {{scoreAnim ? 'score-bounce' : ''}}">{{score}}</text>
+    </view>
+    <view class="info-item timer-item">
+      <text class="timer-label">⏱</text>
+      <text class="timer-value {{timerUrgent ? 'timer-urgent' : ''}}">{{timerText}}</text>
+    </view>
+    <view class="info-item">
+      <text class="info-label">进度</text>
+      <text class="info-value">{{currentIndex}}/{{totalWords}}</text>
+    </view>
+  </view>
+
+  <!-- 进度条 -->
+  <view class="progress-bar">
+    <view class="progress-fill" style="width: {{progressPercent}}%"></view>
+  </view>
+
+  <!-- 中央词语区域 -->
+  <view class="word-area">
+    <view class="category-tag">{{category}}</view>
+    <text class="word-display">{{currentWord}}</text>
+  </view>
+
+  <!-- 底部操作区 - 左右分栏 -->
+  <view class="action-area">
+    <view class="action-btn action-correct" bindtap="onCorrect">
+      <view class="action-icon">✓</view>
+      <text class="action-text">猜对</text>
+    </view>
+    <view class="action-btn action-skip" bindtap="onSkip">
+      <view class="action-icon">✗</view>
+      <text class="action-text">跳过</text>
+    </view>
+  </view>
+</view>

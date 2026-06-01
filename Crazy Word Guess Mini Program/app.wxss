@@ -1,0 +1,10 @@
+/**app.wxss**/
+page {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', sans-serif;
+  color: #2D1B2E;
+  -webkit-font-smoothing: antialiased;
+}
+
+button::after {
+  border: none;
+}
